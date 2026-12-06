@@ -15,9 +15,9 @@ Full Stack Software Engineer with 5+ years of experience building scalable web a
 [![My Skills](https://skillicons.dev/icons?i=java,ts,nodejs,python,vue,react,spring,postgres,docker,mongodb)](https://skillicons.dev)
 
 - **Frontend** → Vue (Nuxt) · React (Next) · TypeScript · Tailwind CSS
-- **Backend** → Java Spring Boot · Node.js · REST APIs
-  **AI** → OpenAI API · LangChain · RAG · LoRA Fine-tuning · Firecrawl
-- **Infrastructure** → Docker · PostgreSQL · MongoDB
+- **Backend** → Java Spring Boot · Node.js · REST APIs · PostgreSQL
+  **AI** → OpenAI API · Python · RAG
+- **Infrastructure** → Docker · Kubernets
 
 ## Actually
 
