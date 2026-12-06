@@ -16,7 +16,7 @@ Full Stack Software Engineer with 5+ years of experience building scalable web a
 
 - **Frontend** → Vue (Nuxt) · React (Next) · TypeScript · Tailwind CSS
 - **Backend** → Java Spring Boot · Node.js · REST APIs · PostgreSQL
-  **AI** → OpenAI API · Python · RAG
+- **AI** → OpenAI API · Python · RAG
 - **Infrastructure** → Docker · Kubernets
 
 ## Actually
