@@ -1,29 +1,44 @@
-# Hi, I'm naur 
-🌐 **Portfolio:** https://inaur.vercel.app
-💼 **LinkedIn:** https://linkedin.com/in/ruanrickelmeramos
+## hi there!
+### im naur
 
-<p>
-Full Stack Software Engineer with 5+ years of experience building scalable web applications, backend services, and AI-powered software. Experienced across the entire software development lifecycle, from system architecture and API design to modern frontend development and cloud deployment. Recently focused on integrating LLMs, RAG architectures, and intelligent automation into production-ready applications.
-</p>
+🌐 **Portfólio:** [inaur.vercel.app](https://inaur.vercel.app)  
+💼 **LinkedIn:** [linkedin.com/in/ruanrickelmeramos](https://www.linkedin.com/in/ruanrickelmeramos)
 
-💻 **Full Stack Software Engineer**  <br>
-📚 Postgraduate in **Software Engineering** CIn UFPE × Motorola <br>
-🎓 Bachelor's in **Systems Analysis and Development**
+Engenheiro de Software e Tech Lead com mais de 5 anos de experiência transformando ideias em produtos web e mobile. Gosto de atuar em toda a jornada de um produto desde a definição da arquitetura e dos serviços de backend até a construção de interfaces limpas, garantia de qualidade de software e apoio aos times para entregarem com segurança. Ultimamente, tenho focado em aplicações reais próprias, além de mentorar pessoas desenvolvedoras e liderar iniciativas de tecnologia.
+
+💻 Engenheiro de Software & Tech Lead  
+🧑‍🏫 Mentor Tech, Professor & Product Owner — **Bolsa Futuro Digital (APONTI / Softex)**  
+📚 Pós-graduação em Engenharia de Software — **CIn-UFPE × Motorola**  
+🎓 Graduação em Análise e Desenvolvimento de Sistemas
+
+---
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=java,ts,nodejs,python,vue,react,spring,postgres,docker,mongodb)](https://skillicons.dev)
+<table>
+  <tr>
+    <td align="center" width="160">
+      <strong>Backend & Mobile</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=java,spring,kotlin,nodejs,python,nestjs&perline=3" />
+    </td>
+    <td align="center" width="160">
+      <strong>Frontend</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nuxtjs,tailwind&perline=3" />
+    </td>
+    <td align="center" width="160">
+      <strong>Bancos de Dados & BaaS</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&perline=2" />
+    </td>
+    <td align="center" width="160">
+      <strong>Infra & DevOps</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,linux&perline=2" />
+    </td>
+  </tr>
+</table>
 
-- **Frontend** → Vue (Nuxt) · React (Next) · TypeScript · Tailwind CSS
-- **Backend** → Java Spring Boot · Node.js · REST APIs · PostgreSQL
-- **AI** → OpenAI API · Python · RAG
-- **Infrastructure** → Docker · Kubernets
+- **Backend & Arquitetura:** Java · Spring Boot · Kotlin · Node.js (Express / NestJS) · Python · APIs REST · Microsserviços
+- **Frontend & Mobile:** TypeScript · React · Next.js · Vue.js · Nuxt · React Native · Jetpack Compose · Tailwind CSS
+- **IA & Dados:** LLMs · Arquiteturas RAG · OpenAI API · PostgreSQL · MySQL · MongoDB · Firebase
+- **QA/QC & DevOps:** Testes Automatizados · CI/CD · Docker · Kubernetes · Git · Linux
 
-## Actually
-
-- Building production-ready AI applications with LLMs and RAG
-- Designing scalable backend services and APIs
-- Exploring South America
-- Open to remote opportunities and relocation
-
-
+---
